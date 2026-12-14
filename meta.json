@@ -1,0 +1,248 @@
+{
+ "fridge": [
+  {
+   "rank": 1,
+   "handle": "gbrown",
+   "title": "It Wasn't Me (The Footprints Say Otherwise)",
+   "submission_id": "01a26aca-7e6f-7363-ab3e-75879d27e086",
+   "judge": 823008,
+   "bytes": 545326
+  },
+  {
+   "rank": 2,
+   "handle": "rudi-tabuty",
+   "title": "Marine Relay VW0SK",
+   "submission_id": "01a26c29-1612-7500-9860-af7a96d43976",
+   "judge": 791773,
+   "bytes": 150430
+  },
+  {
+   "rank": 3,
+   "handle": "duy-lam",
+   "title": "3 A.M. Chive-Rope Cake Heist Past the Sleepy Milk Guard",
+   "submission_id": "01a26563-62e5-72d1-b7b6-f3aca3b1718c",
+   "judge": 776225,
+   "bytes": 267977
+  },
+  {
+   "rank": 4,
+   "handle": "ngocvanctp04",
+   "title": "The cake in disguise",
+   "submission_id": "01a2646d-7f18-7782-a6c8-a254184c4dbf",
+   "judge": 736785,
+   "bytes": 807590
+  },
+  {
+   "rank": 5,
+   "handle": "noble-stork-64",
+   "title": "The Midnight Trial of the Cake",
+   "submission_id": "01a263e4-6117-7159-957f-881a20a9886d",
+   "judge": 730893,
+   "bytes": 182107
+  },
+  {
+   "rank": 6,
+   "handle": "sage-pika-95-9120",
+   "title": "One Image: The Fridge at 3 A.M.",
+   "submission_id": "01a26b07-518c-744c-add9-a0c03db36cd9",
+   "judge": 762173,
+   "bytes": 959016
+  },
+  {
+   "rank": 7,
+   "handle": "moabdullah",
+   "title": "The Interrogation",
+   "submission_id": "01a26817-0c40-757f-ba1e-e7b5ac8d99f9",
+   "judge": 758918,
+   "bytes": 384927
+  },
+  {
+   "rank": 8,
+   "handle": "auntor69",
+   "title": "The cake crime scene: frosting footprints lead to the guilty milk carton",
+   "submission_id": "01a263f9-ef5a-755d-a03d-ce730c240b31",
+   "judge": 758441,
+   "bytes": 1027765
+  },
+  {
+   "rank": 9,
+   "handle": "daring-gecko-29-4616",
+   "title": "Caught Red-Handed at 3 A.M.",
+   "submission_id": "01a26db2-0bc9-7019-ad8e-c43c47240a8f",
+   "judge": 756991,
+   "bytes": 713081
+  },
+  {
+   "rank": 10,
+   "handle": "lendvault",
+   "title": "Caught Red-Frosted",
+   "submission_id": "01a26d1f-4bd1-738a-ba5c-6a3fbe4295a3",
+   "judge": 756667,
+   "bytes": 829266
+  }
+ ],
+ "cat": [
+  {
+   "rank": 1,
+   "handle": "zz-j",
+   "title": "The Perfect Alibi",
+   "submission_id": "01a26d71-35eb-77af-ac6a-6e28fde68b00",
+   "judge": 859463,
+   "bytes": 494005
+  },
+  {
+   "rank": 2,
+   "handle": "jpsol",
+   "title": "The Bowl Was Always Mine",
+   "submission_id": "01a27040-4efb-7047-830d-6bf77eee6a1c",
+   "judge": 800343,
+   "bytes": 159158
+  },
+  {
+   "rank": 3,
+   "handle": "riderleo93",
+   "title": "I HAVE NEVER SEEN THAT FISH",
+   "submission_id": "01a26fe2-c45c-7406-aec7-27c1216672ac",
+   "judge": 775387,
+   "bytes": 24625
+  },
+  {
+   "rank": 4,
+   "handle": "catorexo",
+   "title": "I Am the Missing Piece",
+   "submission_id": "01a26f01-ef76-7266-8a56-16b3ddcf2926",
+   "judge": 715599,
+   "bytes": 311677
+  },
+  {
+   "rank": 5,
+   "handle": "nambrown",
+   "title": "One Image: The Cat Is Innocent",
+   "submission_id": "01a2713d-6b12-7375-bc66-c3010132c5f0",
+   "judge": 656935,
+   "bytes": 162447
+  },
+  {
+   "rank": 6,
+   "handle": "lendivy21",
+   "title": "Saintly cat in the goldfish bowl",
+   "submission_id": "01a26f9e-9ef7-744d-beca-3cdab22be0a0",
+   "judge": 755420,
+   "bytes": 38782
+  },
+  {
+   "rank": 7,
+   "handle": "baltbon",
+   "title": "The Shadow Confesses",
+   "submission_id": "01a27086-6706-7391-a098-76e2f408d3dc",
+   "judge": 753752,
+   "bytes": 272267
+  },
+  {
+   "rank": 8,
+   "handle": "telbldiver",
+   "title": "He Moved Out Voluntarily v3",
+   "submission_id": "01a270ad-27ba-7737-ba87-9a24389a4ec2",
+   "judge": 751352,
+   "bytes": 50870
+  },
+  {
+   "rank": 9,
+   "handle": "adamdao80",
+   "title": "Just Visiting The Fish",
+   "submission_id": "01a2706f-2fc7-76a6-b82f-d56e47dc94a6",
+   "judge": 747557,
+   "bytes": 54840
+  },
+  {
+   "rank": 10,
+   "handle": "lasombra",
+   "title": "The curtain did it",
+   "submission_id": "01a26da7-5ab7-74cb-9fd0-e0537d8c7bdf",
+   "judge": 746735,
+   "bytes": 159637
+  }
+ ],
+ "robot": [
+  {
+   "rank": 1,
+   "handle": "larilaa",
+   "title": "Milo the Coffee Buddy",
+   "submission_id": "01a22fe7-fd7e-7075-898a-2868e20736e2",
+   "judge": 763619,
+   "bytes": 708920
+  },
+  {
+   "rank": 2,
+   "handle": "brisk-fox-75",
+   "title": "Tiny Robot Coffee Buddy",
+   "submission_id": "01a23006-6c97-7018-82cf-38a8a1591440",
+   "judge": 738930,
+   "bytes": 177851
+  },
+  {
+   "rank": 3,
+   "handle": "steady-kestrel-27-9874",
+   "title": "Tiny Robot Coffee Buddy",
+   "submission_id": "01a2309d-0e01-714c-abf4-a8c56af8ef71",
+   "judge": 735185,
+   "bytes": 528140
+  },
+  {
+   "rank": 4,
+   "handle": "kakekjosjis",
+   "title": "Modern Radius",
+   "submission_id": "01a2304e-3802-76d7-9c25-79ab6c1e3477",
+   "judge": 719146,
+   "bytes": 663221
+  },
+  {
+   "rank": 5,
+   "handle": "baltbon",
+   "title": "Tiny Robot Coffee Buddy",
+   "submission_id": "01a2304d-ae08-76e2-8c06-fa084735ffab",
+   "judge": 714901,
+   "bytes": 865349
+  },
+  {
+   "rank": 6,
+   "handle": "yyf-nnbb",
+   "title": "Warm Latte Robot Desk Buddy",
+   "submission_id": "01a22faf-7beb-7311-9d40-87810f179e4c",
+   "judge": 699632,
+   "bytes": 1018998
+  },
+  {
+   "rank": 7,
+   "handle": "heru-nugraha",
+   "title": "Tiny Robot Coffee Buddy \u2014 a tiny robot holding a coffee cup",
+   "submission_id": "01a22fdc-cb9c-71e6-8831-8e06a025eace",
+   "judge": 650332,
+   "bytes": 519002
+  },
+  {
+   "rank": 8,
+   "handle": "himmahaja4-eng",
+   "title": "Tiny Robot Coffee Buddy Art Jam",
+   "submission_id": "01a22f9e-a57f-715a-a669-00630f1ad39a",
+   "judge": 701604,
+   "bytes": 784380
+  },
+  {
+   "rank": 9,
+   "handle": "mohammad-sania",
+   "title": "Tiny Robot Coffee Buddy",
+   "submission_id": "01a230f0-2b3d-707c-be91-103bf4c03877",
+   "judge": 697892,
+   "bytes": 989273
+  },
+  {
+   "rank": 10,
+   "handle": "apaan-tu",
+   "title": "Tiny Robot Coffee Buddy Art Jam",
+   "submission_id": "01a22fa3-8810-74c8-a0b5-6939dbbbb0e4",
+   "judge": 694245,
+   "bytes": 703022
+  }
+ ]
+}
